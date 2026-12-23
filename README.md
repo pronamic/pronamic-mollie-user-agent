@@ -13,5 +13,3 @@ This WordPress plugin sets a specific user agent string for all HTTP API request
 ## Links
 
 - https://www.pronamic.eu/
-
-[![Pronamic - Work with us](https://github.com/pronamic/brand-resources/blob/main/banners/pronamic-work-with-us-leaderboard-728x90%404x.png)](https://www.pronamic.eu/contact/)
